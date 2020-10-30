@@ -12,3 +12,5 @@ Rika's work focused on prototype development as well as most of the aesthetic de
 ## Isabella 
 
 Isabella's work focused on promotional material for the project such as posters and often helped maintain communication methods.
+
+# Googledrive link
