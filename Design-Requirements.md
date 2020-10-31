@@ -37,19 +37,3 @@ Users are able to access other services, and use the application with other jobs
 ## Location
 The application should be aware of the user’s location. 
 
-
-
-
-// move to the design process section
-#  Requirements
-The requirement needed for the prototype are as such.
-## Low fidelity prototype
-* Wireframes
-* Original Idea
-* Interviews for specific data points
-* Integration of insights from interviews
-## High fidelity prototype
-* Figma Prototype
-* Graphic elements for Figma prototype
-* Website
-* Promotional poster
