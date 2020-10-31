@@ -23,6 +23,22 @@ Consistency is essential in navigation and learnability of the interface. Consis
 ## Affordance
 Affordance will be applied to evidently distinguish the interactive elements from non-interactive elements. Different types of visual elements will have distinguishing aesthetic features so users can easily differentiate these kinds of components, with additional consistency to enforce the different design characteristics. 
 
+# System Requirements
+
+## Offline Use
+The system should be available to use offline, as users may not always be in areas with good connection, or may not have the finances to use data at any given point. 
+
+## Resume Creation
+Users should be able to fill in a digital form that automatically creates a digital resume in their desired template. 
+
+## Referral to other services
+Users are able to access other services, and use the application with other jobseeking services to ensure their options are not limited. The automated resume can be downloaded as a document and used in other applications. 
+
+## Location
+The application should be aware of the user’s location. 
+
+
+
 
 // move to the design process section
 #  Requirements
