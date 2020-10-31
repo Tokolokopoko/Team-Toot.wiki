@@ -21,6 +21,9 @@ VSD (Value Sensitive Design) was considered in the design of this stage of the p
 
 The high fidelity prototype resulted in having two primary pathways to demonstrate the core functionalities of an existing user and a returning user. It highlights the job searching function, the profile, messaging potential employers, the range of jobs users can find, and the automated resume creation. 
 
+![](https://i.imgur.com/a2X6GNb.png)
+![](https://i.imgur.com/eVuhX5Y.png)
+
 ## User Testing
 The high fidelity prototype produced on Figma, was brought in front of various people of different backgrounds for testing. This process started with a “free play” session where the user would interact with the prototype without any guiding questions to see if they can understand the product much like any user downloading it for the first time. From there users would then be told guiding questions such as “create an account” or “add a video” to see how effectively they could navigate the prototype. After this step users were asked more emotional questions such as “do you believe Samaritan is effective in humanizing homeless people.” After this point all that was asked if they would change anything about the app. Any issues that were found to reoccur were discussed with the group and fixed accordingly.
 
